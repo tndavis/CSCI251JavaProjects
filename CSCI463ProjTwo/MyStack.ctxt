@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=MyStack
+comment1.params=
+comment1.target=MyStack()
+comment1.text=\r\n\ constructor\ construct\ an\ empty\ stack\r\n
+comment2.params=item
+comment2.target=void\ push(java.lang.Object)
+comment2.text=\r\n\ push\ push\ a\ given\ element\ on\ the\ top\ of\ the\ stack\r\n
+comment3.params=
+comment3.target=boolean\ isEmpty()
+comment3.text=\r\n\ isEmpty\ return\ true\ if\ the\ stack\ is\ empty;\ false\ otherwise\r\n\ @return\ true\ if\ the\ stack\ is\ empty;\ false\ otherwise\r\n
+comment4.params=
+comment4.target=java.lang.Object\ peek()
+comment4.text=\r\n\ peek\ Return\ the\ top\ element\r\n
+comment5.params=
+comment5.target=void\ pop()
+comment5.text=\r\n\ pop\ Remove\ the\ top\ element\ from\ the\ stack.\ If\ the\ stack\ is\ empty,nothing\ happen\r\n
+comment6.params=
+comment6.target=int\ size()
+comment6.text=\r\n\ size\ return\ the\ size\ of\ the\ stack\r\n\ @return\ number\ of\ elements\ in\ stack\r\n
+numComments=7

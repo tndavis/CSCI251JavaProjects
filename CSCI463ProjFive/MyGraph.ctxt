@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=MyGraph
+comment1.params=numberOfVertices
+comment1.target=MyGraph(int)
+comment1.text=\r\n\ create\ a\ graph\ with\ given\ number\ of\ vertices\ with\ no\ edges\r\n\ @param\ numberOfVertices\ number\ of\ vertices\ of\ the\ graph\r\n
+comment2.params=graph
+comment2.target=MyGraph(int[][])
+comment2.text=\r\n\ create\ a\ graph\ with\ given\ matrix\ representation\r\n\ @param\ graph\ The\ matrix\ representation\ on\ the\ given\ graph.\ Assume\ column\ 0\ and\ row\ 0\ are\ not\ used\r\n
+comment3.params=startVertex
+comment3.target=java.lang.String\ bfs(int)
+comment3.text=\r\n\ return\ a\ String\ that\ represent\ the\ vertices\ in\ order\ if\ the\ BFS\ algorithm\ is\ used\ to\ traversal\ the\ graph\r\n\ starting\ from\ the\ given\ vertex.\ If\ the\ startVertex\ not\ exists,\ return\ an\ error\ message\r\n\ @param\ startVertex\ The\ vertex\ where\ the\ traversal\ starts\r\n\ @return\ A\ String\ that\ describes\ the\ vertices\ visited\ in\ order\r\n
+comment4.params=startVertex
+comment4.target=java.lang.String\ dfs(int)
+comment4.text=\r\n\ return\ a\ String\ that\ represents\ the\ vertices\ in\ order\ if\ the\ DFS\ algorithm\ is\ used\ to\ traversal\ the\ graph\r\n\ starting\ from\ the\ given\ vertex.\ If\ the\ startVertex\ not\ exist,\ return\ an\ error\ message\r\n\ @param\ startVertex\ The\ vertex\ where\ the\ traversal\ starts\r\n\ @return\ An\ ArrayList\ of\ Integer\ that\ represents\ the\ vertices\ visited\ in\ order\r\n
+numComments=5

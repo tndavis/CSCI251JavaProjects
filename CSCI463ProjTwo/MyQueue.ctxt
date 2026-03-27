@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=MyQueue
+comment1.params=
+comment1.target=MyQueue()
+comment1.text=\r\n\ constructor\ construct\ an\ empty\ queue\r\n
+comment2.params=
+comment2.target=boolean\ isEmpty()
+comment2.text=\r\n\ isEmpty\ return\ true\ if\ the\ queue\ is\ empty;\ false\ otherwise\r\n\ @return\ true\ if\ the\ queue\ is\ empty;\ false\ otherwise\r\n
+comment3.params=
+comment3.target=int\ size()
+comment3.text=\r\n\ size\ return\ the\ size\ of\ the\ queue\r\n\ @return\ the\ number\ of\ elements\ in\ queue\r\n
+comment4.params=
+comment4.target=java.lang.Object\ peek()
+comment4.text=\r\n\ peek\ return\ the\ front\ element\ of\ the\ queue\r\n\ @return\ the\ front\ element\ of\ the\ queue.\ If\ the\ queue\ is\ empty,\ return\ null\r\n
+comment5.params=
+comment5.target=void\ pop()
+comment5.text=\r\n\ pop\ remove\ the\ front\ element\ of\ the\ queue\r\n
+comment6.params=item
+comment6.target=void\ push(java.lang.Object)
+comment6.text=\r\n\ push\ push\ a\ new\ element\ to\ the\ queue\r\n
+numComments=7

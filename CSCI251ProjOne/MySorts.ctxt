@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=MySorts
+comment0.text=\r\n\ MySorts\ class\ that\ implements\ Insert\ Sort,\ Select\ Sort,\ Quick\ Sort,\ and\ Merge\ Sort\ used\ in\ CSCI251ProjOne.java\ \ \ \ \r\n\r\n\ @author\ Taylor\ Davis\r\n\ @version\ June\ 7,\ 2023\r\n
+comment1.params=arr
+comment1.target=void\ insertSort(int[])
+comment2.params=arr
+comment2.target=void\ selectSort(int[])
+comment3.params=arr\ begin\ end
+comment3.target=int\ pivot(int[],\ int,\ int)
+comment4.params=arr\ begin\ end
+comment4.target=void\ quickSortRecursive(int[],\ int,\ int)
+comment5.params=arr
+comment5.target=void\ quickSort(int[])
+comment6.params=arr\ start\ middle\ end
+comment6.target=void\ merge(int[],\ int,\ int,\ int)
+comment7.params=arr\ begin\ end
+comment7.target=void\ mergeSortRecursive(int[],\ int,\ int)
+comment8.params=arr
+comment8.target=void\ mergeSort(int[])
+numComments=9
